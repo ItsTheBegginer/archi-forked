@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="description" content="None" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Archi Docs</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "What Archi is";
+        var mkdocs_page_input_path = "index.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="." class="icon icon-home"> Archi Docs
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">What Archi is</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#two-layers">Two layers</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#what-you-install">What you install</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#parts-you-can-replace">Parts you can replace</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#who-it-is-for">Who it is for</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="quickstart/">Quickstart</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="context-layer/">The context layer</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="operations-layer/">The operations layer</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="bundles-and-packs/">Bundles and packs</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="connecting-an-agent/">Connecting an agent</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="adding-a-source/">Adding a source</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="writing-an-automation/">Writing an automation</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Operating</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="operating/">Overview</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="operating/commands/">What each command does</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="operating/doctor/">archi doctor</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="operating/evals/">archi eval</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="operating/persistence/">Data persistence</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="operating/upgrade-and-migration/">Upgrade and migration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="operating/cutover/">Cutover runbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="operating/footguns/">Footgun ledger</a>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="contributing-a-pack/">Contributing a pack</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="library/">Library (generated)</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Reference</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="reference/cli/">Commands</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="reference/archi-yaml/">archi.yaml and ops.yaml</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="reference/pack-format/">Pack and bundle format</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="reference/connector-caches/">Connector caches</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="reference/adr/">Design records</a>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="migration-from-v2/">Moving from v2 to 3.0</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">v2 (legacy)</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/">Home</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/install/">Install</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/quickstart/">Quickstart</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/user_guide/">User Guide</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/data_sources/">Data Sources</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/services/">Services</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/models_providers/">Models & Providers</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/agents_tools/">Agents & Tools</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/configuration/">Configuration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/cli_reference/">CLI Reference</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/api_reference/">API Reference</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/benchmarking/">Benchmarking</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/advanced_setup_deploy/">Advanced Setup</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/helm_deployment/">Helm Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/developer_guide/">Developer Guide</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="v2/troubleshooting/">Troubleshooting</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href=".">Archi Docs</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">What Archi is</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/archi-physics/archi/edit/master/docs/index.md" class="icon icon-github"> Edit on GitHub</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="what-archi-is">What Archi is</h1>
+<p>Archi automates operations for scientific computing: experiment computing
+operations, analysis user support, data quality and cluster management.
+Agents watch the system and propose actions. Once a person approves a
+proposal, a separate component carries it out; in 3.0 no automation acts on
+its own. Every step is grounded in your facility's own knowledge, and its
+result is written back into that knowledge.</p>
+<p>Archi 3.0 ships the context layer, the automation runtime and two
+automations. <a href="library/packs/ticket-triage/"><code>ticket-triage</code></a> triages new and
+updated Redmine, JIRA and ServiceNow tickets: it drafts a cited reply for a
+person to send, or proposes a status change, assignment or reply that runs
+only after a person approves it.
+<a href="library/packs/instance-health/"><code>instance-health</code></a> watches the Archi
+instance itself.</p>
+<p>Archi is built on OKG, a knowledge graph with a publish step, a set of read
+tools and a review ledger. You do not need to know OKG to start. This site
+explains each OKG idea where Archi uses it.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>This is the 3.0 documentation. The earlier chatbot is documented under
+<a href="v2/">v2 (legacy)</a>. See <a href="migration-from-v2/">Moving from v2 to 3.0</a>.</p>
+</div>
+<h2 id="two-layers">Two layers</h2>
+<p>Automation is only as good as what the agent knows. So Archi has two layers.</p>
+<ol>
+<li><strong>The <a href="context-layer/">context layer</a></strong> holds what your facility knows:
+   documentation, tickets, catalogs, monitoring, code and the record of past
+   operations. It has to be solid. That means current, complete for the
+   questions automations depend on, linked across sources, cited on every
+   read, and measured.</li>
+<li><strong>The <a href="operations-layer/">operations layer</a></strong> runs automations over that
+   context. Each one follows the same loop: signal, context, proposal,
+   decision, action, outcome. Actions run under explicit autonomy levels, up
+   to L2 in 3.0. Outcomes go back into the context layer, so the next triage
+   can see what happened last time.</li>
+</ol>
+<p>The working rule is: <strong>algorithmic first, agents for judgment.</strong> Fixed checks
+(invariants, freshness, thresholds, evals) decide everything they can. Agents
+handle what needs reading and judgment.</p>
+<h2 id="what-you-install">What you install</h2>
+<p>You install a <a href="bundles-and-packs/">bundle</a>: a named selection of packs. A
+pack is the smallest installable piece, such as one source family or one
+automation. Four bundles ship today:</p>
+<table>
+<thead>
+<tr>
+<th>Bundle</th>
+<th>For</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cern-team</code></td>
+<td>Any CERN team: documentation and meetings, with no credentials needed to start.</td>
+</tr>
+<tr>
+<td><code>cms-physics</code></td>
+<td>CMS physics: analysis notes, published summaries, physics TWiki pages and the analyses that link them.</td>
+</tr>
+<tr>
+<td><code>cms-comp-ops</code></td>
+<td>CMS computing operations: sites, storage, datasets, workflows, site status and past incidents.</td>
+</tr>
+<tr>
+<td><code>cluster-manager</code></td>
+<td>Any cluster operator, at any site: documentation, tickets, operational memory, and optionally Slurm, HTCondor, ServiceNow and node health.</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="library/">library</a> lists every bundle and pack with what it
+reads. Your own sources and automations can ship as packs from your own
+package. Start with the <a href="quickstart/">quickstart</a>: it takes an empty machine
+to a cited answer with the <code>cern-team</code> bundle.</p>
+<h2 id="parts-you-can-replace">Parts you can replace</h2>
+<p>Most parts can be replaced, and the defaults work out of the box. The
+knowledge graph and the automation runtime cannot be replaced in 3.0.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Default in 3.0</th>
+<th>How you replace it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Knowledge graph</td>
+<td>OKG (AKMON)</td>
+<td>Not replaceable in 3.0. The MCP tool surface (<code>search</code>, <code>expand</code>, <code>inspect</code>, <code>filter</code>, <code>map</code>, <code>aggregate</code>) is the contract another store would have to meet.</td>
+</tr>
+<tr>
+<td>Ingestion</td>
+<td>Archi connectors</td>
+<td>Any pip package that registers packs through the <code>archi.packs</code> entry point. See <a href="contributing-a-pack/">Contributing a pack</a>.</td>
+</tr>
+<tr>
+<td>Tools</td>
+<td>The instance's OKG MCP server plus Archi live tools</td>
+<td>Any MCP server declared in the instance. See <a href="connecting-an-agent/">Connecting an agent</a>.</td>
+</tr>
+<tr>
+<td>Automation runtime</td>
+<td>OKG deployment workflows</td>
+<td>An external runner using the proposal API. This waits on an upstream OKG change.</td>
+</tr>
+<tr>
+<td>Agent and chat</td>
+<td>Open WebUI, built in</td>
+<td>Anything that speaks MCP: Claude Code, Codex, OpenClaw, your own.</td>
+</tr>
+<tr>
+<td>Language model</td>
+<td>Chat: a local ollama model (default <code>llama3.1:8b</code>). Agents over MCP: the agent's own model.</td>
+<td>Chat: <code>--answer chat_model=</code>, <code>--ollama-url</code>, or a connection added in Open WebUI. Agents: their own configuration. Archi stores no model API key.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="who-it-is-for">Who it is for</h2>
+<p>First, operations teams: CMS computing operations, CRAB support, WisDQM and
+cluster managers at any site. Second, a team that only wants the context
+layer and an agent over it in an afternoon. That team installs the same
+bundles with no automation selected.</p>
+<p>The design is in <a href="reference/adr/">ADR 0002</a>.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="quickstart/" class="btn btn-neutral float-right" title="Quickstart">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/archi-physics/archi" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+    
+      <span><a href="quickstart/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
+
+<!--
+MkDocs version : 1.6.1
+Build Date UTC : 2026-12-04 14:38:47.226776+00:00
+-->
